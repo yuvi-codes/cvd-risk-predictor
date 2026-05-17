@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+wandb/
+models/*.pkl
+data/raw/
+logs/
+node_modules/
+frontend/dist/
